@@ -19,3 +19,5 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `xxx
 * Draw.io desktop
 * Visual Studio Code
 * Github Desktop
+
+Lisäksi opettajan työasemaan asenetaan Windows-palvelin etäpääkäyttötyökalut.
