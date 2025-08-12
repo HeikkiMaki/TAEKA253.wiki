@@ -18,4 +18,4 @@ Koneet nimetään seuraavala tavalla: `WSEK3A253-00`, Jossa kaksi viimeistä num
 
 | Koneen nimi | MAC-Osoite | IP-osoite |
 |---|---|---|    
-
+WSEK3A253-00 | ? | ?
