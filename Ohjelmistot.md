@@ -17,3 +17,4 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `xxx
 * PDFGear
 * Draw.io desktop
 * Visual Studio Code
+* Github Desktop
