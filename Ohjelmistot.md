@@ -11,6 +11,7 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `xxx
 
 # Sovellusohjelmat
 
+* VMWare Workstation Pro
 * Word
 * PowerPoint
 * Excel 
