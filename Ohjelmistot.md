@@ -21,3 +21,8 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `xxx
 * Github Desktop
 
 Lisäksi opettajan työasemaan asenetaan Windows-palvelin etäpääkäyttötyökalut.
+
+```powershell
+$Tiedosto = C:\Users\adm\documents\settings.cfg
+$Tiedosto | Out-Gridview 
+```
