@@ -5,10 +5,10 @@ Luokan A253 työasemat ovat **Lenovo XXX**-sarjan tietokoneita.
 
 | Komponentti | Arvo |
 |---|---|
-Prosessori | AMD Ryzen 7 PRO 8700GE w/ Radeon 780M Graphics  (3.65 GHz) 
+Prosessori | AMD Ryzen 7 PRO 8700GE
 Keskusmuisti | 32,0 GB
 1.Levy | ?
-Näytönohjain | ?
+Näytönohjain | Radeon 780M Graphics 
 Verkkokortti | ?
 Äänikortti | ?
 
