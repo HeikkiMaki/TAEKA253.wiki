@@ -21,6 +21,7 @@ Perusköyttöjärjestelmänä on **Windows 11 Pro** koontikäännös `26100.4946
 * Github Desktop https://desktop.github.com/download/
 * Chrome https://www.google.com/chrome/?brand=JJTC&ds_kid=43700078760035394&gad_campaignid=20812632360
 * Firefox https://www.firefox.com/en-US/browsers/desktop/windows/
+
 Lisäksi opettajan työasemaan asenetaan Windows-palvelin etäpääkäyttötyökalut.
 
 ```powershell
