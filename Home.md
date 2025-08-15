@@ -9,8 +9,8 @@ Prosessori | AMD Ryzen 7 PRO 8700GE
 Keskusmuisti | 32,0 GB
 1.Levy | ?
 Näytönohjain | Radeon 780M Graphics 
-Verkkokortti | ?
-Äänikortti | ?
+Verkkokortti | Realtek PCIe GbE Family Controller
+Äänikortti | AMD High Definition Audio Device/Realtek High Definition Audio(SST)
 
 ## Koneiden nimet ja osoitteet
 
