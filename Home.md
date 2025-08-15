@@ -7,7 +7,7 @@ Luokan A253 työasemat ovat **Lenovo 12RQ001JMX**-sarjan tietokoneita.
 |---|---|
 Prosessori | AMD Ryzen 7 PRO 8700GE
 Keskusmuisti | 32,0 GB
-1.Levy | ?
+1.Levy | 1Tera
 Näytönohjain | Radeon 780M Graphics 
 Verkkokortti | Realtek PCIe GbE Family Controller
 Äänikortti | AMD High Definition Audio Device/Realtek High Definition Audio(SST)
