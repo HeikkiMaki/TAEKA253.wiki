@@ -4,10 +4,10 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `261
 
 # Apuohjelmat 
 
-* ShareX-kuvakaappaus
-* Git-versionhallinta
-* WinSCP-tiedonsiirto-ohjelma
-* PuTTy-pääteohjelma
+* ShareX-kuvakaappaus https://getsharex.com/downloads
+* Git-versionhallinta https://git-scm.com/downloads/win
+* WinSCP-tiedonsiirto-ohjelma https://winscp.net/download/WinSCP-6.5.3-Setup.exe/download
+* PuTTy-pääteohjelma https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 # Sovellusohjelmat
 
