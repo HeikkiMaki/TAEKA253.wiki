@@ -1,6 +1,6 @@
 # Käyttöjärjestelmä
 
-Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `26100.4946`
+Perusköyttöjärjestelmänä on **Windows 11 Pro** koontikäännös `26100.4946`
 
 # Apuohjelmat 
 
