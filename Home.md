@@ -1,5 +1,5 @@
 # Windows 11 -työasemat
-Luokan A253 työasemat ovat **Lenovo XXX**-sarjan tietokoneita.
+Luokan A253 työasemat ovat **Lenovo GM0XHFK2**-sarjan tietokoneita.
 
 ## Koneen perustiedot
 
