@@ -18,7 +18,7 @@ Perusköyttöjärjestelmänä on **Windows 11 Enterprise** koontikäännös `261
 * PDFGear https://www.pdfgear.com/windows-user-guide/download-install-pdfgear-on-windows.htm
 * Draw.io desktop https://github.com/jgraph/drawio-desktop/releases/tag/v28.0.6
 * Visual Studio Code https://code.visualstudio.com/docs/setup/windows
-* Github Desktop
+* Github Desktop https://desktop.github.com/download/
 
 Lisäksi opettajan työasemaan asenetaan Windows-palvelin etäpääkäyttötyökalut.
 
