@@ -17,3 +17,6 @@ Paina Turn Windows features on or off
 <img width="413" height="336" alt="3YLmP0hiQN" src="https://github.com/user-attachments/assets/de9fc375-0068-4d23-a3cc-4447bb63f271" />
 
 Clikkaa Hyper-V ja sitten ok
+
+### Hyper-V-hallinta oikeudet
+Jotta teitokoneen käyttäjä pääsevät luomaa uusia Hyper-V-järjestelmiä, heillä on annettava oikeudet käyttää Hyper-V Manager- sovellusta. Se tehdään lisäämällä käyttäjä `Hyper-V Administrators`-käyttäjäryhmään. Jos halutaan, että kaikki toimialueen käyttäjät saavat luoda ja konfiduroida virtuaalikoneita, lisätään toimialueen `Domain Users`-ryhmä paikalliseen `Hyper-V Administators`-ryhmän jäseneksi.
