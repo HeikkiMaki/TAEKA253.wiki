@@ -23,3 +23,8 @@ Jotta teitokoneen käyttäjä pääsevät luomaa uusia Hyper-V-järjestelmiä, h
 
 Avaa `Control Panel` ja sieltä `User Accounts`. 
 <img width="1125" height="634" alt="explorer_BEYK6xfRD2" src="https://github.com/user-attachments/assets/2494ec89-e11f-472f-a799-c18d5eba256a" />
+
+Paina `Manage User Accounts`
+
+ 
+<img width="463" height="510" alt="image" src="https://github.com/user-attachments/assets/f6c0ca6f-ca58-411a-8154-23e90d4937ce" />
