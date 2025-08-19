@@ -12,4 +12,4 @@ Hyper-V otettiin kättöön lisäämällä siihen liittyen Windows ominaisuudet 
 <img width="1123" height="547" alt="TwiSxJMGQF" src="https://github.com/user-attachments/assets/02784249-7c0b-413b-b602-02105976c5e6" />
 
 
-<img width="415" height="368" alt="OptionalFeatures_rft2D5kZ6g" src="https://github.com/user-attachments/assets/d12a6ba3-c9c2-4794-ac3d-2268f7ba8037" />
+<img width="413" height="336" alt="3YLmP0hiQN" src="https://github.com/user-attachments/assets/de9fc375-0068-4d23-a3cc-4447bb63f271" />
