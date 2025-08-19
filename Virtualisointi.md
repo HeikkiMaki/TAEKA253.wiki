@@ -8,6 +8,7 @@ Hyper-V otettiin kättöön lisäämällä siihen liittyen Windows ominaisuudet 
 
 <img width="1123" height="547" alt="KU946xH7Rk" src="https://github.com/user-attachments/assets/dc02e42b-de86-4721-bddc-ae27157fffcf" />
 
+Paina Programms
 
 <img width="1123" height="547" alt="TwiSxJMGQF" src="https://github.com/user-attachments/assets/02784249-7c0b-413b-b602-02105976c5e6" />
 
