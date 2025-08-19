@@ -30,3 +30,5 @@ Paina `Manage User Accounts`, siirry `Advanced`- välilehdelle ja paina `Advance
 
 
 <img width="463" height="510" alt="image" src="https://github.com/user-attachments/assets/35d9342f-da09-47f4-8bf3-21e712eb15cd" />
+
+Ryhmän avaamisen jälkeen painetaan `Add`-painiketta ja lisätään toimialueesta (Location starasoft.intra) `Domain Users` -ryhmä. Lisäksi lisätään paikallinen asennuksessa käytetty tunnus rymään. 
