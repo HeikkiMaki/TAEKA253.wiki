@@ -12,6 +12,7 @@ Perusköyttöjärjestelmänä on **Windows 11 Pro** koontikäännös `26100.4946
 # Sovellusohjelmat
 
 * VMWare Workstation Pro
+* Teams for School https://www.microsoft.com/en-us/education/products/teams
 * Word
 * PowerPoint
 * Excel 
