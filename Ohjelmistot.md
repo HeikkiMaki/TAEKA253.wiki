@@ -29,3 +29,7 @@ Lisäksi opettajan työasemaan asenetaan Windows-palvelin etäpääkäyttötyök
 $Tiedosto = C:\Users\adm\documents\settings.cfg
 $Tiedosto | Out-Gridview 
 ```
+
+## Verkko-resurssit
+
+Asennusmediat ja harjoitukset materiaalit löytyvät verkkolevyltä `M:`, jonka UNC-polku on `\\DC2\image`.
